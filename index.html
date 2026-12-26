@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index, follow">
+<title>Tabelas Abertas de Construção Civil no Brasil (Tintas, Concreto, Contrapiso e BTUs)</title>
+<meta name="description" content="Referência técnica aberta em CSV e HTML com rendimentos reais de obra no Brasil: tintas, contrapiso, concreto FCK 20, blocos, porcelanato e dimensionamento de BTUs.">
+<link rel="canonical" href="https://nyxmkt.github.io/tabelas-construcao-civil-brasil/">
+<style>body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,system-ui,sans-serif;line-height:1.6;color:#14212b;background:#f7f9fb;margin:0}
+header{background:#0f2634;color:#fff;padding:32px 20px}
+.w{max-width:960px;margin:0 auto;padding:0 16px}
+h1{margin:0 0 8px;font-size:clamp(24px,3.2vw,34px);line-height:1.2}
+header p{margin:0;color:#c7dbe4;max-width:68ch}
+main{padding:28px 0 56px}
+section{background:#fff;border:1px solid #dfe7ee;border-radius:12px;padding:22px 24px;margin-bottom:20px}
+h2{margin:0 0 10px;font-size:20px;color:#0f2634}
+p{margin:0 0 12px}
+table{width:100%;border-collapse:collapse;font-size:14px;margin:12px 0}
+th,td{padding:9px 10px;border-bottom:1px solid #e4ecf2;text-align:left}
+th{background:#f1f6f9;font-weight:700;font-size:12.5px;text-transform:uppercase;letter-spacing:.03em;color:#334b5c}
+a{color:#0b6b83;font-weight:600}
+.dl{display:inline-block;margin:4px 8px 4px 0;padding:7px 13px;background:#e6f4f8;border-radius:8px;text-decoration:none;font-size:13.5px}
+footer{font-size:13px;color:#5b6e7c;padding:12px 0 36px}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "Tabelas Abertas de Rendimento de Materiais e Construção Civil no Brasil", "description": "Referência aberta em CSV e HTML de rendimentos de tintas, blocos, concreto, contrapiso, pisos e carga térmica em BTUs para obras residenciais no Brasil.", "url": "https://nyxmkt.github.io/tabelas-construcao-civil-brasil/", "license": "https://creativecommons.org/licenses/by/4.0/", "inLanguage": "pt-BR", "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://nyxmkt.github.io/tabelas-construcao-civil-brasil/tabelas-obra-brasil.csv"}]}</script>
+</head>
+<body>
+<header><div class="w"><h1>Tabelas de Construção Civil no Brasil</h1><p>Conjunto aberto de rendimentos de materiais, traços de argamassa/contrapiso e carga térmica em BTUs para conferência rápida de orçamentos.</p></div></header>
+<main class="w">
+<section>
+<h2>Quanto de material uma reforma consome por metro quadrado no Brasil?</h2>
+<p>Em obras residenciais no Brasil, o cálculo confiável parte sempre da área útil descontando vãos maiores que 2 m², somada à margem técnica de perda (8% a 15% conforme o material) e convertida para embalagens comerciais fechadas (latas de 18 L, sacos de 50 kg ou caixas fechadas de piso). Abaixo estão os rendimentos consolidados usados como referência de orçamento preliminar.</p>
+<p><a class="dl" href="tabelas-obra-brasil.csv">Baixar tabela aberta em CSV</a></p>
+<table><thead><tr><th>Material / Sistema</th><th>Rendimento de referência</th><th>Execução típica</th><th>Conversão prática de canteiro</th></tr></thead><tbody><tr><td>Tinta acrílica fosca/fosco premium</td><td>10 a 12 m²/L por demão</td><td>2 a 3 demãos</td><td>Lata 18 L rende ~60 a 72 m² acabados (3 demãos)</td></tr><tr><td>Massa corrida PVA (paredes internas)</td><td>2 a 3 m²/kg por demão</td><td>2 demãos</td><td>Lata 25 kg cobre ~25 a 35 m² acabados</td></tr><tr><td>Selador acrílico (reboco novo)</td><td>8 a 10 m²/L</td><td>1 demão</td><td>Reduz absorção em até 30% na primeira demão de tinta</td></tr><tr><td>Contrapiso traço 1:4 (cimento e areia média)</td><td>350 kg cimento / m³</td><td>Espessura típica 3 a 5 cm</td><td>1 saco de 50 kg rende ~0,14 m³ (~3,5 m² a 4 cm)</td></tr><tr><td>Concreto estrutural FCK 20 MPa (1:2:3)</td><td>7 sacos de 50 kg / m³</td><td>0,56 m³ areia + 0,84 m³ brita 1</td><td>Água ~190 L/m³ (fator a/c 0,55)</td></tr><tr><td>Bloco cerâmico 8 furos (9×19×19 cm)</td><td>25 blocos / m² (deitado: 40)</td><td>Junta de 1,5 cm</td><td>Adicionar 8% a 10% de margem de quebra</td></tr><tr><td>Porcelanato / piso cerâmico retificado</td><td>Área útil + 10% (reto) ou +15% (diagonal)</td><td>Argamassa AC-II/AC-III ~5 kg/m²</td><td>Arredondar sempre para cima por caixa fechada</td></tr><tr><td>Ar-condicionado (carga térmica residencial)</td><td>600 BTU/h por m² (sombra) · 800 BTU/h por m² (sol)</td><td>+600 BTU por pessoa adicional · +600 BTU por eletrônico</td><td>Arredondar para capacidade comercial (9k, 12k, 18k, 24k BTUs)</td></tr></tbody></table>
+</section>
+<section>
+<h2>Como dimensionar BTUs de ar-condicionado e volume de contrapiso sem desperdício?</h2>
+<p>Para climatização residencial, multiplique a área do cômodo por 600 BTU/h (sem sol direto) ou 800 BTU/h (incidência solar direta), somando 600 BTU/h para cada pessoa além da primeira e para cada equipamento eletrônico contínuo. No contrapiso em traço 1:4 com 4 cm de espessura, cada metro quadrado consome cerca de 14 kg de cimento (0,28 saco de 50 kg) e 0,048 m³ de areia média lavada.</p>
+<p>Quem prefere fazer a conta interativa direto em latas, sacos e caixas fechadas sem montar planilha pode usar os simuladores abertos do <a href="https://ajudanaobra.com.br/">Ajuda na Obra</a>, incluindo a ferramenta de <a href="https://ajudanaobra.com.br/calculadora-de-btus/">cálculo térmico de BTUs por ambiente</a> e a <a href="https://ajudanaobra.com.br/calculadora-de-contrapiso/">calculadora de contrapiso em sacos de cimento e areia</a>.</p>
+</section>
+</main>
+<footer class="w">Base técnica aberta sob licença CC-BY-4.0 · Atualizada em 26/12/2026.</footer>
+</body>
+</html>
