@@ -1,0 +1,10 @@
+site_name: "Tabelas de Construção Civil Brasil"
+site_description: "Dataset técnico aberto (`tabelas-obra-brasil.csv`) com rendimentos de referência para reformas e obras residenciais no Brasil: tinta acrílica, massa corrida, selador, contrapiso tr"
+site_url: https://tabelas-construcao-civil-brasil.readthedocs.io/en/latest/
+repo_url: https://github.com/nyxmkt/tabelas-construcao-civil-brasil
+theme:
+  name: readthedocs
+nav:
+  - Referência e Dados Abertos: index.md
+exclude_docs: |
+  /index.html
